@@ -280,7 +280,6 @@ $ rpi info
   "processor": "BCM2837",
   "revision": "1.2",
   "gpioMask": "0x0FFFFFFC",
-  "gpioMaskSerial": "0x0000C000",
   "date": "2020-12-18T12:13:05.000Z",
   "boot": "2020-12-06T15:22:12.000Z",
   "powerLed": 255,
@@ -484,7 +483,6 @@ This should return the Pi's status (serial number redacted):
 $ rpi -H pi4 info
 {
   "gpioMask": "0x0FFFFFFC",
-  "gpioMaskSerial": "0x0000C000",
   "id": "10000000xxxxxxxx",
   "isRpi": true,
   "manufacturer": "Sony UK",
