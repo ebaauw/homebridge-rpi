@@ -24,11 +24,11 @@
   },
   "engines": {
     "homebridge": "^2.4.0",
-    "node": "^24||^22"
+    "node": "^26||^24||^22"
   },
   "dependencies": {
-    "hb-rpi-tools": "~1.0.10",
-    "homebridge-lib": "~8.1.5"
+    "hb-rpi-tools": "~1.0.11-0",
+    "homebridge-lib": "~9.0.0-0"
   },
   "scripts": {
     "prepare": "standard",
