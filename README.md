@@ -482,30 +482,18 @@ This should return the Pi's status (serial number redacted):
 ```
 $ rpi -H pi4 info
 {
+  "id": "FC8B8376B2D7408D",
+  "cpu": "BCM2712",
   "gpioMask": "0x0FFFFFFC",
-  "id": "10000000xxxxxxxx",
-  "isRpi": true,
   "manufacturer": "Sony UK",
   "memory": "4GB",
-  "model": "4B",
-  "modelRevision": "1.1",
-  "prettyName": "Raspberry Pi 4B 1.1 (4GB)",
-  "processor": "BCM2711",
-  "supportsFan": false,
-  "supportsPowerLed": true,
-  "supportsUsbPower": false,
-  "revision": "C03111",
-  "state": {
-    "date": "2023-11-16T14:12:10.000Z",
-    "boot": "2023-10-15T14:23:22.000Z",
-    "powerLed": 0,
-    "fan": null,
-    "load": 0.25,
-    "temp": 52.5,
-    "freq": 1800457088,
-    "volt": 0.9035,
-    "throttled": "0x00000000"
-  }
+  "model": "5",
+  "modelRevision": "1.0",
+  "prettyName": "Raspberry Pi 5 1.0 (4GB)",
+  "revision": "C04170",
+  "supportsFan": true,
+  "supportsPowerLed": false,
+  "supportsUsbPower": false
 }
 ```
 
