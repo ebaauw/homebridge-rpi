@@ -27,7 +27,7 @@
     "node": "^26||^24||^22"
   },
   "dependencies": {
-    "hb-rpi-tools": "~1.0.11",
+    "hb-rpi-tools": "~1.0.12",
     "homebridge-lib": "~9.0.2"
   },
   "scripts": {
